@@ -1,0 +1,61 @@
+.main {
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    gap: 40px;
+
+}
+
+.image {
+    width: 328px;
+    height: 280px;
+    border-radius: 8%;
+    padding: 16px;
+    padding-bottom: none;
+
+}
+
+.box-1 {
+    border: 2px solid #009AF0;
+    width: 360px;
+    height: 554px;
+    border-radius: 8px;
+    padding: 16px;
+    background-color: white;
+
+
+}
+
+.bir {
+    padding-left: 16px;
+    color: #009AF0;
+    font-size: 20px;
+    font-weight: 700;
+    font-size: 23px;
+}
+
+.ikki {
+    padding-left: 16px;
+    color: #1E1E1E;
+    font-weight: 400;
+    font-size: 16px;
+    font-size: 1910;
+
+
+}
+
+.uch {
+    border: 5px solid #009AF0;
+    border-radius: 8px;
+    padding: 8px 16px;
+    background-color: #009AF0;
+    color: white;
+    font-weight: 700;
+    font-size: 16px;
+    margin-left: 16px;
+
+}
+
+.bbody {
+    background-color: #202842;
+}
